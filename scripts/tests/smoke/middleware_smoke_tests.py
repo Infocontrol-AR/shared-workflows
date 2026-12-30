@@ -480,7 +480,7 @@ def test_check_qdrant_collection():
     url = f"https://76812338-c24f-4eb9-9b37-6a3c99eb379b.us-east-1-0.aws.cloud.qdrant.io:6333/collections/{collection_name}"
     headers = {
         "accept": "*/*",
-        "api-key": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2Nlc3MiOiJtIn0.8ElM5ohCbfZBjJPLoMSNz8S38YtnocllwiH5R29Fuqo",
+        "api-key": os.environ.get("QDRANT_API_KEY", ""),
     }
 
     try:
@@ -725,7 +725,7 @@ def test_delete_qdrant_collection():
     url = f"https://76812338-c24f-4eb9-9b37-6a3c99eb379b.us-east-1-0.aws.cloud.qdrant.io:6333/collections/{collection_name}"
     headers = {
         "accept": "*/*",
-        "api-key": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2Nlc3MiOiJtIn0.8ElM5ohCbfZBjJPLoMSNz8S38YtnocllwiH5R29Fuqo",
+        "api-key": os.environ.get("QDRANT_API_KEY", ""),
     }
 
     try:
